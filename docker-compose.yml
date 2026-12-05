@@ -2,7 +2,7 @@ name: fishing-shop
 
 services:
   postgres:
-    image: postgres:16
+    image: postgres:19
     container_name: fishing-shop-postgres
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-shop}

@@ -2,7 +2,7 @@ name: fishing-shop-prod
 
 services:
   postgres:
-    image: postgres:16
+    image: postgres:19
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB:?set POSTGRES_DB}
